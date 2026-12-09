@@ -1,0 +1,16 @@
+﻿build/
+.vs/
+*.user
+*.suo
+.workbuddy/tmp/
+
+# CMake 生成物（就地构建时产生）
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CMakeConfigureLog.yaml
+ZERO_CHECK.vcxproj*
+ALL_BUILD.vcxproj*
+
+# 回归测试运行输出
+test/*-result.txt
