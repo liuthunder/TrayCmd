@@ -62,7 +62,7 @@ powershell -ExecutionPolicy Bypass -File .\发布.ps1              # 构建并�
 powershell -ExecutionPolicy Bypass -File .\发布.ps1 -SkipBuild   # 只发布现有 dist 里的 exe
 ```
 
-发布会把 `dist\TrayCmd.exe` 复制到 `D:\syn\tools\托盘cmd\dist\`。
+发布会把 `dist\TrayCmd.exe` 复制到 `D:\syn\tools\TrayCmd\dist\`。
 
 ## 回归测试
 

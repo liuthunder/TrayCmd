@@ -1,11 +1,11 @@
 ﻿<#
 .SYNOPSIS
-    构建并发布 托盘cmd 到 D:\syn\tools\托盘双屏
+    构建并发布 托盘cmd 到 D:\syn\tools\TrayCmd
 
 .DESCRIPTION
     1. 用 CMake 构建 Release（默认执行，可用 -SkipBuild 跳过）
     2. 把构建产物同步到项目 dist 目录
-    3. 把 dist\TrayCmd.exe 复制到 D:\syn\tools\托盘双屏\dist\
+    3. 把 dist\TrayCmd.exe 复制到 D:\syn\tools\TrayCmd\dist\
 
 .EXAMPLE
     powershell -ExecutionPolicy Bypass -File .\发布.ps1
@@ -20,7 +20,7 @@ param(
 
 $ErrorActionPreference = 'Stop'
 
-$AppName     = '托盘cmd'
+$AppName     = 'TrayCmd'
 $ExeName     = 'TrayCmd.exe'
 $ProjectRoot = $PSScriptRoot
 $BuildDir    = Join-Path $ProjectRoot 'build'
